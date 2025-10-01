@@ -1,0 +1,11 @@
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\bin\Debug\net8.0\TramConstruire.deps.json
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\bin\Debug\net8.0\TramConstruire.dll
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\bin\Debug\net8.0\TramConstruire.pdb
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\TramConstruire.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\TramConstruire.AssemblyInfoInputs.cache
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\TramConstruire.AssemblyInfo.cs
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\TramConstruire.csproj.CoreCompileInputs.cache
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\TramConstruire.dll
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\refint\TramConstruire.dll
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\TramConstruire.pdb
+C:\Users\Alya\source\repos\TramConstruire\TramConstruire\obj\Debug\net8.0\ref\TramConstruire.dll

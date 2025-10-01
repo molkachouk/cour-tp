@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TramConstruire", "TramConstruire\TramConstruire.csproj", "{4F71E65B-E034-4321-8232-747A0E61754E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TramConsole", "TramConsole\TramConsole.csproj", "{19547EBD-1406-4037-93A2-03C071C33148}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F71E65B-E034-4321-8232-747A0E61754E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F71E65B-E034-4321-8232-747A0E61754E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F71E65B-E034-4321-8232-747A0E61754E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F71E65B-E034-4321-8232-747A0E61754E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19547EBD-1406-4037-93A2-03C071C33148}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19547EBD-1406-4037-93A2-03C071C33148}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19547EBD-1406-4037-93A2-03C071C33148}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19547EBD-1406-4037-93A2-03C071C33148}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF3CBB6C-30CD-4376-BA25-02035E89D089}
+	EndGlobalSection
+EndGlobal
